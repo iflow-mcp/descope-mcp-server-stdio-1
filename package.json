@@ -1,9 +1,12 @@
 {
-  "name": "descope-mcp-server",
+  "name": "@iflow-mcp/descope-mcp-server",
   "version": "1.0.0",
   "description": "",
   "type": "module",
   "main": "index.js",
+  "bin": {
+    "descope-mcp-server": "build/index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
